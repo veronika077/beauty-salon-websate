@@ -1,0 +1,87 @@
+<div>
+    <div class="eyebrow">Our philosophy</div>
+    <h2>Красота<br>в деталях.</h2>
+
+    <p>
+      LUMIÈRE — это больше, чем салон красоты.
+      Это место, где можно остановиться,
+      выдохнуть и посвятить время себе.
+
+      <br><br>
+
+      Мы верим, что настоящая красота начинается
+      с заботы о себе, внимания к деталям
+      и любви к своему отражению.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+
+  <div class="section-title">
+    <div class="eyebrow">Our atmosphere</div>
+    <h2>Атмосфера LUMIÈRE</h2>
+    <p>Маленькие детали большого удовольствия</p>
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600" alt="Beauty salon">
+    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600" alt="Nail care">
+    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" alt="Beauty makeup">
+  </div>
+</section>
+
+<section class="section booking" id="booking">
+
+  <div class="section-title">
+    <div class="eyebrow">Make an appointment</div>
+    <h2>Время для себя.</h2>
+    <p>Оставьте заявку, и мы свяжемся с вами</p>
+  </div>
+
+  <form id="bookingForm">
+
+    <input type="text" placeholder="Ваше имя" required>
+
+    <input type="tel" placeholder="Номер телефона" required>
+
+    <select required>
+      <option value="">Выберите услугу</option>
+      <option>Уход за волосами</option>
+      <option>Маникюр</option>
+      <option>Косметология</option>
+      <option>Брови и ресницы</option>
+      <option>Макияж</option>
+      <option>SPA-ритуалы</option>
+    </select>
+
+    <input type="date" required>
+
+    <textarea placeholder="Комментарий (необязательно)" rows="3"></textarea>
+
+    <button type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+
+    <div id="message"></div>
+
+  </form>
+</section>
+
+<footer>
+  <div class="logo">LUMIÈRE.</div>
+  <div>© 2026 LUMIÈRE BEAUTY STUDIO</div>
+  <div>Beauty begins with you.</div>
+</footer>
+
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  document.getElementById('message').textContent =
+    'Спасибо! Ваша демонстрационная заявка принята.';
+
+  this.reset();
+});
+</script>
+
+</body>
+</html>
